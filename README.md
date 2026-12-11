@@ -1,10 +1,95 @@
-<h1 align="center"> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Anshu+Shee;Aspiring+Full+Stack+Developer;MERN+%7C+Scalable+Web+Apps" alt="Typing SVG" /> </a></h1><div align="center"> <img src="https://img.shields.io/badge/Open%20to%20Opportunities-00C853?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to Opportunities" /> &nbsp;&nbsp; <img src="https://komarev.com/ghpvc/?username=AnshuShee&label=Profile%20Views&color=00C853&style=for-the-badge" alt="Profile Views" /></div><br><div align="center"> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"></div>
-🔸 About Me<img src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif" height="300" width="400" align="right" style="margin-left: 20px;" alt="coding animation" />
-- 🎓 Pursuing **B.Tech in Computer Science at Swaminarayan University**
-- 💻 Aspiring **Full Stack Developer** specializing in the **MERN Stack**##### 
-- 💡 Passionate about clean **UI/UX** design and smooth animations##### 
-- 🧠 Strong in **DSA & Problem Solving** — actively grinding [LeetCode](https://leetcode.com/u/anshushee/)
-▪️ Debugging the present to architect tomorrow.
-- 🤝 Love collaborating and working in **team environments**
-- 🚀 Building real-world projects to turn ideas into impactful products <br clear="right"/><div align="center"> <img src="
-https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"></div>### 🌐 Connect With Me<div align="center"> <a href="https://portfolio-anshu-shee.vercel.app/" target="_blank"> <img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /> </a> &nbsp; <a href="https://www.linkedin.com/in/anshu-shee-3119183a0/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> &nbsp; <a href="https://x.com/anshu_shee" target="_blank"> <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /> </a> &nbsp; <a href="Google Drive" target="_blank"> <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /> </a></div><div align="center"> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"></div>### 🛠️ Tech Stack<div align="center"><b>Frontend</b></div><div align="center"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=000" /> <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /></div><br><br><div align="center"><b>Backend & Database</b></div><div align="center"> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" /> <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white" /> <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" /></div><br><br><div align="center"><b>Languages & Tools</b></div><div align="center"> <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" /> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" /> <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></div><div align="center"> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"></div>### 📊 GitHub Stats & Most Used Languages<div align="center"> <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=AnshuShee&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00C853&icon_color=00C853&text_color=FFFFFF" height="180" alt="GitHub Stats" /> &nbsp; <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AnshuShee&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00C853&text_color=FFFFFF&langs_count=8" height="180" alt="Most Used Languages" /></div><div align="center"> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"></div>### 🔥 GitHub Streak Stats<div align="center"> <img src="https://streak-stats.demolab.com/?user=AnshuShee&theme=chartreuse-dark&hide_border=true&background=0D1117&ring=00C853&fire=00C853&currStreakLabel=00C853" alt="GitHub Streak" /></div><div align="center"> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"></div>### 📈 Contribution Activity<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnshuShee&bg_color=0D1117&color=00C853&line=00C853&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" /></div><div align="center"> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider"></div><img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="100%"><br><br><p align="center"><em>⭐ If you like my work, consider giving a star to my repositories!</em></p><img src="https://capsule-render.vercel.app/api?type=waving&color=00C853&height=100&section=footer" width="100%"/><img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" align="center"/>
+<h1 align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Anshu+Shee;Full+Stack+Developer;MERN+Stack+%7C+Scalable+Web+Applications" alt="Typing SVG" />
+  </a>
+</h1>
+
+<p align="center">
+  B.Tech Computer Science student building scalable, user-focused web applications.
+</p>
+
+<p align="center">
+  <a href="https://portfolio-anshu-shee.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/anshu-shee-3119183a0/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/anshu_shee"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://leetcode.com/u/anshushee/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="YOUR_RESUME_LINK_HERE"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
+## About
+
+I am pursuing a B.Tech in Computer Science at Swaminarayan University, with a focus on full-stack development using the MERN stack. I enjoy turning ideas into production-ready products with clean architecture and thoughtful UI/UX.
+
+- Full-stack development with React, Node.js, Express and MongoDB
+- Strong foundation in data structures and algorithms, actively practicing on [LeetCode](https://leetcode.com/u/anshushee/)
+- Focus on clean UI/UX design and smooth, purposeful animations
+- Comfortable working in collaborative, team-based environments
+- Currently learning: TypeScript, Next.js, System Design
+
+> Debugging the present to architect tomorrow.
+
+---
+
+## Tech Stack
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind&theme=dark" alt="Frontend" />
+</p>
+
+**Backend and Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postman&theme=dark" alt="Backend and Database" />
+</p>
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark" alt="Languages" />
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel&theme=dark" alt="Tools" />
+</p>
+
+---
+
+## Featured Projects
+
+| Project | Description | Tech Stack | Links |
+|---------|-------------|------------|-------|
+| **Project Name 1** | One line on what it does and the problem it solves | React, Node.js, MongoDB | [Live Demo](#) / [Source](#) |
+| **Project Name 2** | One line on what it does and the problem it solves | React, Redux, Express, JWT | [Live Demo](#) / [Source](#) |
+| **Project Name 3** | One line on what it does and the problem it solves | MERN, Tailwind CSS | [Live Demo](#) / [Source](#) |
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=AnshuShee&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00C853&icon_color=00C853&text_color=FFFFFF" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AnshuShee&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00C853&text_color=FFFFFF&langs_count=8" height="180" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=AnshuShee&theme=chartreuse-dark&hide_border=true&background=0D1117&ring=00C853&fire=00C853&currStreakLabel=00C853" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnshuShee&bg_color=0D1117&color=00C853&line=00C853&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
+</p>
+
+---
+
+## Contact
+
+I am open to internships, junior full-stack roles and collaborations. Feel free to reach out through [LinkedIn](https://www.linkedin.com/in/anshu-shee-3119183a0/), [X](https://x.com/anshu_shee) or email.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00C853&height=80&section=footer" width="100%" alt="footer" />
