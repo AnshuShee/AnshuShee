@@ -21,53 +21,56 @@
 
 ## About
 
-I am pursuing a B.Tech in Computer Science at Swaminarayan University, with a focus on full-stack development using the MERN stack. I enjoy turning ideas into production-ready products with clean architecture and thoughtful UI/UX.
-
-- Full-stack development with React, Node.js, Express and MongoDB
-- Strong foundation in data structures and algorithms, actively practicing on [LeetCode](https://leetcode.com/u/anshushee/)
-- Focus on clean UI/UX design and smooth, purposeful animations
-- Comfortable working in collaborative, team-based environments
-- Currently learning: TypeScript, Next.js, System Design
-
-> Debugging the present to architect tomorrow.
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <p>
+        I am pursuing a B.Tech in Computer Science at Swaminarayan University, with a focus on full-stack development using the MERN stack. I enjoy turning ideas into production-ready products with clean architecture and thoughtful UI/UX.
+      </p>
+      <ul>
+        <li>Full-stack development with React, Node.js, Express and MongoDB</li>
+        <li>Strong foundation in data structures and algorithms, actively practicing on <a href="https://leetcode.com/u/anshushee/">LeetCode</a></li>
+        <li>Focus on clean UI/UX design and smooth, purposeful animations</li>
+        <li>Comfortable working in collaborative, team-based environments</li>
+        <li>Currently learning: TypeScript, Next.js, System Design</li>
+      </ul>
+      <p><i>Debugging the present to architect tomorrow.</i></p>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://user-images.githubusercontent.com/74038190/212897707-026174ef-f09d-4d41-a4bb-c7266f5420b0.gif" width="100%" alt="Developer animation" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Tech Stack
 
-**Frontend**
+<div align="center">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind&theme=dark" alt="Frontend" />
-</p>
+<b>Frontend</b>
+<br><br>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind&theme=dark" alt="Frontend" />
 
-**Backend and Database**
+<br><br>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postman&theme=dark" alt="Backend and Database" />
-</p>
+<b>Backend and Database</b>
+<br><br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postman&theme=dark" alt="Backend and Database" />
 
-**Languages**
+<br><br>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark" alt="Languages" />
-</p>
+<b>Languages</b>
+<br><br>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark" alt="Languages" />
 
-**Tools**
+<br><br>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel&theme=dark" alt="Tools" />
-</p>
+<b>Tools</b>
+<br><br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel&theme=dark" alt="Tools" />
 
----
-
-## Featured Projects
-
-| Project | Description | Tech Stack | Links |
-|---------|-------------|------------|-------|
-| **Project Name 1** | One line on what it does and the problem it solves | React, Node.js, MongoDB | [Live Demo](#) / [Source](#) |
-| **Project Name 2** | One line on what it does and the problem it solves | React, Redux, Express, JWT | [Live Demo](#) / [Source](#) |
-| **Project Name 3** | One line on what it does and the problem it solves | MERN, Tailwind CSS | [Live Demo](#) / [Source](#) |
+</div>
 
 ---
 
